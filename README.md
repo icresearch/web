@@ -26,7 +26,7 @@ All in `assets/brand/`, copied from the brand kit in the ops repo (`ops/brand/lo
 | File | Use |
 |------|-----|
 | `ic-research-horizontal-reverse.svg` / `-primary.svg` | Header logo: reverse on dark, primary on light |
-| `ic-research-mark-reverse.svg` / `-primary.svg` | I/C mark alone, for small phones (header) |
+| `ic-research-mark-reverse.svg` / `-primary.svg` | Streak mark alone, for small phones (header) |
 | `ic-research-horizontal-tagline-reverse.svg` / `-primary.svg` | Footer logo, with the tagline (only at 240px wide or more) |
 
 Each logo is two `<img>` elements (`.on-dark`, `.on-light`); CSS shows the one that matches the active theme. Don't recolour the files; follow the logo rules in `ops/brand/README.md`.
@@ -57,15 +57,15 @@ Then visit http://localhost:8000.
 
 **Contact email.** Search for `hello@intelligencepercompute.com`. It appears in the Contact section and the footer.
 
-**Colors and spacing.** Design tokens are CSS custom properties on `:root` at the top of the `<style>` block (values from `ops/brand/colors/tokens.css`): background, foreground, muted, line, field, amber and teal (with text-safe variants that meet WCAG AA contrast), max width, and the fluid side gutter.
+**Colors and spacing.** Design tokens are CSS custom properties on `:root` at the top of the `<style>` block (values from `ops/brand/colors/tokens.css`): background, foreground, muted, line, field; `--accent` (amber, the one accent on a surface) and the role colours `--ai`, `--research`, `--growth`, `--progress`, `--humanity`, each with a `-text` variant for small text that meets WCAG AA; `--chart-1` to `--chart-6` for chart series in brand order; max width, and the fluid side gutter. Each theme block (dark default, light) sets the values for that theme. Change colours in `ops/brand/build/tokens.py` first, then copy the values here.
 
 **Theme.** Dark is the default; light follows the visitor's OS setting (`prefers-color-scheme: light`). The toggle in the header saves a choice in `localStorage` (`ic-theme`) and sets `data-theme` on `<html>`, which overrides the OS setting. Theme values live in the `:root` blocks near the top of the `<style>` block.
 
-**Fonts.** Loaded from Google Fonts: Playfair Display (headings), Inter (body), DM Mono (labels).
+**Fonts.** Loaded from Google Fonts: Sora (headings), Manrope (body), Martian Mono (labels).
 
 ## Share previews
 
-Link previews on WhatsApp, LinkedIn, Slack, X and others come from the Open Graph and Twitter tags in `<head>`: title, description, and `assets/brand/og-image-1200x630-dark.png`. Image URLs are absolute (`https://www.intelligencepercompute.com/...`), as the platforms require.
+Link previews on WhatsApp, LinkedIn, Slack, X and others come from the Open Graph and Twitter tags in `<head>`: title, description, and `assets/brand/og-streak-1200x630-dark.png`. Image URLs are absolute (`https://www.intelligencepercompute.com/...`), as the platforms require.
 
 The images come from the brand kit (`ops/brand/social/web`, dark and light, 1200x630). To change the card, regenerate it in the ops repo with `python3 brand/build/build.py` and copy the file here. Use a new file name when the image changes, so platforms don't serve a cached copy.
 
