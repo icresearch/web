@@ -1479,6 +1479,85 @@
             text-wrap: pretty;
         }
 
+        /* Startup programs: one light strip in both themes, no per-logo boxes */
+        .programs {
+            margin: 0 calc(var(--gutter) * -1);
+            padding: 48px var(--gutter) 40px;
+            background: #f7f6f1;
+            color: #15201f;
+            text-align: center;
+        }
+
+        .programs-label {
+            margin: 0;
+            color: #5c6662;
+            font-family: "Martian Mono", monospace;
+            font-size: 11px;
+            font-weight: 400;
+            letter-spacing: .08em;
+            line-height: 1.5;
+            text-transform: uppercase;
+        }
+
+        .programs-lede {
+            margin: 10px 0 0;
+            font-size: 15px;
+        }
+
+        .programs-list {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 28px clamp(32px, 5vw, 60px);
+            margin: 32px 0 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .programs-list a {
+            display: block;
+            padding: 12px 0;
+        }
+
+        .programs-list a:focus-visible {
+            outline-color: #15201f;
+        }
+
+        .programs-list img {
+            display: block;
+            max-width: 100%;
+        }
+
+        .program-nvidia {
+            width: 164px;
+            height: auto;
+        }
+
+        .program-aws {
+            width: 128px;
+            height: auto;
+        }
+
+        .program-eleven {
+            width: 220px;
+            height: auto;
+        }
+
+        .programs-name {
+            font-size: 18px;
+            font-weight: 600;
+            letter-spacing: -.01em;
+            white-space: nowrap;
+        }
+
+        .programs-note {
+            margin: 32px 0 0;
+            color: #5c6662;
+            font-size: 12px;
+            line-height: 1.6;
+        }
+
         /* Footer */
 
         footer {
@@ -2204,6 +2283,27 @@
                         </div>
                     </div>
                 </div>
+            </section>
+
+            <!-- Startup programs. Logos are the owners' official files: don't recolour or alter them. The strip
+                 stays light in both themes because the AWS Activate logo has dark lettering. -->
+            <section class="programs" aria-labelledby="programs-title">
+                <h2 id="programs-title" class="programs-label">Startup programs</h2>
+                <p class="programs-lede">I/C Research is a research lab of Levit8 Labs. These are the startup programs we are
+                    part of.</p>
+                <ul class="programs-list">
+                    <li><img class="program-nvidia" src="assets/programs/nvidia-inception-badge.png" width="636" height="280"
+                            alt="NVIDIA Inception Program, membership held by Levit8 Labs" loading="lazy" /></li>
+                    <li><img class="program-aws" src="assets/programs/aws-activate.png" width="253" height="69"
+                            alt="AWS Activate" loading="lazy" /></li>
+                    <li><span class="programs-name">Sarvam Startup Program</span></li>
+                    <li><a href="https://elevenlabs.io/startup-grants" target="_blank" rel="noopener noreferrer"><img
+                                class="program-eleven" src="assets/programs/elevenlabs-grants.webp" width="1496"
+                                height="132" alt="ElevenLabs Grants" loading="lazy" /></a></li>
+                    <li><span class="programs-name">Notion for Startups</span></li>
+                </ul>
+                <p class="programs-note">NVIDIA Inception membership is held by Levit8 Labs, our parent company. Names and
+                    logos are trademarks of their owners. Participation does not imply endorsement.</p>
             </section>
         </div>
     </main>

@@ -15,6 +15,7 @@ apple-touch-icon.png, android-chrome-*.png, maskable-512.png, site.webmanifest  
 robots.txt, sitemap.xml
 assets/
   brand/          Logos (SVG) and share-preview images (PNG), copied from the brand kit (ops/brand)
+  programs/       Official startup-program logos (see "Startup programs" below)
   social/         icon-512.png
 images/           Logo concept images and screenshots (reference only; excluded from deploys)
 ```
@@ -62,6 +63,18 @@ Then visit http://localhost:8000.
 **Theme.** Dark is the default; light follows the visitor's OS setting (`prefers-color-scheme: light`). The toggle in the header saves a choice in `localStorage` (`ic-theme`) and sets `data-theme` on `<html>`, which overrides the OS setting. Theme values live in the `:root` blocks near the top of the `<style>` block.
 
 **Fonts.** Loaded from Google Fonts: Sora (headings), Manrope (body), Martian Mono (labels).
+
+## Startup programs
+
+The light strip after the Connect section lists the lab's startup programs. Logos are the owners' official files; don't recolour or alter them.
+
+| Program | Shown as | Source and conditions |
+|---------|----------|-----------------------|
+| AWS Activate | Logo, not linked | [Activate logo guidelines](https://aws.amazon.com/ru/activate/logo-guidelines/). Keep it less prominent than the I/C logo, don't imply sponsorship, and remove it if the membership ends |
+| ElevenLabs Grants | Logo, linked | Light-background file from the grant email, which says showing it is optional |
+| NVIDIA Inception | Badge, not linked | Membership is held by Levit8 Labs, the parent company; keep the page wording saying so. The file is a copy from `4dface.io`, not from NVIDIA: replace it with the current badge from the Inception member portal and follow the rules there |
+| Sarvam Startup Program | Name | The logo pack requires accepting Sarvam's trademark terms. "Powered by Sarvam" belongs in the product that uses Sarvam, per the programme notes in the ops repo |
+| Notion for Startups | Name | Check the program terms before adding the logo |
 
 ## Share previews
 
